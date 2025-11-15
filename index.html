@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Breezy Comfort Pants - Celana Kasual Tipis & Nyaman | SimpleTech</title>
+    <meta name="description" content="Celana kasual berbahan tipis, ringan, dan adem. Nyaman dipakai seharian dengan desain modern yang mudah dipadukan. Diskon 50% terbatas!">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="/static/favicon.ico">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Feather Icons -->
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Tailwind Config -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#010101',
+                        secondary: '#010741',
+                        accent: '#46798E',
+                        highlight: '#448891',
+                        light: '#E3FBA7'
+                    },
+                    fontFamily: {
+                        'heading': ['Poppins', 'sans-serif'],
+                        'body': ['Roboto', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <!-- Schema Markup -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org/",
+        "@type": "Product",
+        "name": "Clothing Thin Casual Pants",
+        "description": "Celana kasual berbahan tipis, ringan, dan adem dengan karet pinggang elastis dan tali serut untuk kenyamanan maksimal.",
+        "brand": {
+            "@type": "Brand",
+            "name": "SimpleTech"
+        },
+        "offers": {
+            "@type": "Offer",
+            "price": "175478",
+            "priceCurrency": "IDR",
+            "priceValidUntil": "2024-12-31",
+            "availability": "https://schema.org/InStock"
+        }
+    }
+    </script>
+</head>
+<body class="font-body bg-white text-primary">
+    <!-- Navigation -->
+    <custom-navbar></custom-navbar>
+
+    <!-- Hero Section -->
+    <section class="relative min-h-screen flex items-center justify-center overflow-hidden bg-gradient-to-br from-secondary to-accent">
+        <div class="absolute inset-0 bg-black/40 z-0"></div>
+        <div class="relative z-10 container mx-auto px-4 text-center text-white">
+            <div class="max-w-4xl mx-auto">
+                <h1 class="font-heading text-4xl md:text-6xl lg:text-7xl font-bold mb-6 leading-tight">
+                    Feel The <span class="text-light">Breezy Comfort</span>
+                </h1>
+                <p class="text-xl md:text-2xl mb-8 opacity-90 max-w-3xl mx-auto">
+                    Celana kasual tipis yang membuat Anda tetap sejuk dan stylish sepanjang hari
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center items-center mb-8">
+                    <div class="flex items-center gap-2 text-light">
+                        <i data-feather="check-circle" class="w-5 h-5"></i>
+                        <span>Bahan Breathable</span>
+                    </div>
+                    <div class="flex items-center gap-2 text-light">
+                        <i data-feather="check-circle" class="w-5 h-5"></i>
+                        <span>Pinggang Elastis</span>
+                    </div>
+                    <div class="flex items-center gap-2 text-light">
+                        <i data-feather="check-circle" class="w-5 h-5"></i>
+                        <span>Gratis Ongkir</span>
+                    </div>
+                </div>
+                <div class="bg-white/10 backdrop-blur-lg rounded-2xl p-6 max-w-2xl mx-auto mb-8">
+                    <div class="flex items-center justify-center gap-4 mb-4">
+                            <span class="text-2xl line-through opacity-70">Rp 350.956</span>
+                            <span class="text-4xl font-bold text-light">Rp 175.478</span>
+                        </div>
+                        <p class="text-sm opacity-80 mb-4">🔥 Diskon 50% Berakhir Dalam:</p>
+                        <div id="countdown" class="flex gap-2 justify-center text-lg font-semibold">
+                            <span class="bg-white/20 px-3 py-1 rounded-lg">01</span>:<span class="bg-white/20 px-3 py-1 rounded-lg">00</span>:<span class="bg-white/20 px-3 py-1 rounded-lg">00</span>
+                    </div>
+</div>
+                <a href="#order" class="inline-flex items-center gap-2 bg-light text-secondary px-8 py-4 rounded-full font-semibold text-lg hover:bg-white transition-all duration-300 transform hover:scale-105 shadow-lg">
+                    <i data-feather="shopping-bag" class="w-5 h-5"></i>
+                    Pesan Sekarang - Diskon 50%
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Gallery -->
+    <section class="py-20 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="font-heading text-3xl md:text-4xl font-bold mb-4">Lihat Keunggulan Produk</h2>
+                <p class="text-lg text-gray-600 max-w-2xl mx-auto">Celana kasual yang dirancang khusus untuk kenyamanan maksimal dalam aktivitas sehari-hari</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-shadow duration-300">
+                    <img src="https://pic.compgoo.com/uploads/91ec720883670748cb2769d7bc3f79cf.jpg?_t=1763227473&_s=907cf087416bd179bef819d06a79362f&_token=f4bf43a924d8b2e4a501c1c2166a12a1&_e=10&_c=308d3cd502597f4dd39fb952492b9ba8" 
+                         alt="Clothing Thin Casual Pants - Tampilan Depan" 
+                         class="w-full object-cover hover:scale-105 transition-transform duration-500">
+                </div>
+                
+                <div class="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-shadow duration-300">
+                    <img src="https://static.compgoo.com/uploads/60faa8e695cd2b922f84168f43f70a69.gif" 
+                         alt="Clothing Thin Casual Pants - Detail Bahan" 
+                         class="w-full object-cover hover:scale-105 transition-transform duration-500">
+                </div>
+                
+                <div class="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-shadow duration-300">
+                    <img src="https://static.compgoo.com/uploads/3a2e20fac277498b03e56479e5e2b05b.gif" 
+                         alt="Clothing Thin Casual Pants - Fleksibilitas Gerak" 
+                         class="w-full object-cover hover:scale-105 transition-transform duration-500">
+                </div>
+                
+                <div class="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-shadow duration-300">
+                    <img src="https://static.compgoo.com/uploads/628dc8f4fa079a7121a16a56cfc50e78.640x1000.jpg" 
+                         alt="Clothing Thin Casual Pants - Model Wanita" 
+                         class="w-full object-cover hover:scale-105 transition-transform duration-500">
+                </div>
+                
+                <div class="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-shadow duration-300">
+                    <img src="https://static.compgoo.com/uploads/c322f5ea955ee8b2da9ba9fe82b3f700.gif" 
+                         alt="Clothing Thin Casual Pants - Karet Pinggang Elastis" 
+                         class="w-full object-cover hover:scale-105 transition-transform duration-500">
+                </div>
+                
+                <div class="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-shadow duration-300">
+                    <img src="https://static.compgoo.com/uploads/a4f5e51e73e8bc3931a9d6b7c8c3c63e.gif" 
+                         alt="Clothing Thin Casual Pants - Tampilan Samping" 
+                         class="w-full object-cover hover:scale-105 transition-transform duration-500">
+                </div>
+            </div>
+</div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="font-heading text-3xl md:text-4xl font-bold mb-4">Kenapa Harus Pilih Celana Ini?</h2>
+                <p class="text-lg text-gray-600 max-w-2xl mx-auto">Dirancang khusus untuk memberikan pengalaman terbaik dalam beraktivitas</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="text-center group">
+                    <div class="w-20 h-20 mx-auto mb-4 bg-light rounded-full flex items-center justify-center group-hover:scale-110 transition-transform duration-300">
+                        <i data-feather="wind" class="w-8 h-8 text-accent"></i>
+                    </div>
+                    <h3 class="font-heading text-xl font-semibold mb-2">Bahan Breathable</h3>
+                    <p class="text-gray-600">Material tipis dan ringan yang membuat kulit tetap bernapas</p>
+                </div>
+                
+                <div class="text-center group">
+                    <div class="w-20 h-20 mx-auto mb-4 bg-light rounded-full flex items-center justify-center group-hover:scale-110 transition-transform duration-300">
+                        <i data-feather="activity" class="w-8 h-8 text-accent"></i>
+                    </div>
+                    <h3 class="font-heading text-xl font-semibold mb-2">Fleksibel Bergerak</h3>
+                    <p class="text-gray-600">Karet pinggang elastis memberikan kebebasan bergerak</p>
+                </div>
+                
+                <div class="text-center group">
+                    <div class="w-20 h-20 mx-auto mb-4 bg-light rounded-full flex items-center justify-center group-hover:scale-110 transition-transform duration-300">
+                        <i data-feather="droplet" class="w-8 h-8 text-accent"></i>
+                    </div>
+                    <h3 class="font-heading text-xl font-semibold mb-2">Cepat Kering</h3>
+                    <p class="text-gray-600">Mudah dicuci dan cepat kering, praktis untuk daily use</p>
+                </div>
+                
+                <div class="text-center group">
+                    <div class="w-20 h-20 mx-auto mb-4 bg-light rounded-full flex items-center justify-center group-hover:scale-110 transition-transform duration-300">
+                        <i data-feather="trending-up" class="w-8 h-8 text-accent"></i>
+                    </div>
+                    <h3 class="font-heading text-xl font-semibold mb-2">Style Modern</h3>
+                    <p class="text-gray-600">Desain kasual yang mudah dipadukan dengan berbagai gaya</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Order Section -->
+    <section id="order" class="py-20 bg-gradient-to-br from-accent to-highlight">
+        <div class="container mx-auto px-4">
+            <div class="max-w-4xl mx-auto">
+                <div class="text-center mb-12 text-white">
+                    <h2 class="font-heading text-3xl md:text-4xl font-bold mb-4">Pesan Sekarang</h2>
+                    <p class="text-xl opacity-90">Jangan lewatkan diskon 50% yang berakhir segera!</p>
+                </div>
+                
+                <div class="bg-white/10 backdrop-blur-lg rounded-3xl p-8 border border-white/20">
+                    <!-- OrderOnline Embed Code -->
+                    <div class="ooef">
+                        <form class="orderonline-embed-form" 
+                              data-username="nava" 
+                              data-product-slug="clothing-thin-casual-pants" 
+                              data-product-id="691241947a908bdb630f1266" 
+                              id="oo-embed-form-clothing-thin-casual-pants-7575" 
+                              data-origin="orderonline">
+                            <div class="ooef-loader">
+                                <style>
+                                    .ooef-loader{visibility: hidden;opacity: 0;position: absolute;left: 0;right: 0;top: 0;bottom: 0;display: flex;justify-content: center;align-items: center;flex-direction: column;animation: ooLoadingIn 10s ease;-webkit-animation: ooLoadingIn 10s ease;animation-fill-mode: forwards;overflow: hidden}
+                                    @keyframes ooLoadingIn{0%{visibility: hidden;opacity: 0}20%{visibility: visible;opacity: 0}100%{visibility: visible;opacity: 1}}
+                                    @-webkit-keyframes ooLoadingIn{0%{visibility: hidden;opacity: 0}20%{visibility: visible;opacity: 0}100%{visibility: visible;opacity: 1}}
+                                    .ooef-loader>div,.ooef-loader>div:after{border-radius: 50%;width: 2.5rem;height: 2.5rem}
+                                    .ooef-loader>div{font-size: 10px;position: relative;text-indent: -9999em;border: .25rem solid #f5f5f5;border-left: .25rem solid #55c4cf;-webkit-transform: translateZ(0);-ms-transform: translateZ(0);transform: translateZ(0);-webkit-animation: ooLoading 1.1s infinite linear;animation: ooLoading 1.1s infinite linear}
+                                    .ooef-loader.error>div{border-left: .25rem solid #ff4500;animation-duration: 5s}
+                                    @-webkit-keyframes ooLoading{0%{-webkit-transform: rotate(0);transform: rotate(0)}100%{-webkit-transform: rotate(360deg);transform: rotate(360deg)}}
+                                    @keyframes ooLoading{0%{-webkit-transform: rotate(0);transform: rotate(0)}100%{-webkit-transform: rotate(360deg);transform: rotate(360deg)}}
+                                </style>
+                                <div aria-live="polite" role="status"><div>Loading...</div></div>
+                            </div>
+                        </form>
+                    </div>
+                    
+                    <script>
+                        if (typeof xLogError != 'function') {
+                            var xLogError = function (error) {
+                                var req = new XMLHttpRequest();
+                                var payload = JSON.stringify({ url: document.location.href, line: error.line, stack: error.stack });
+                                var params = 'message=' + encodeURIComponent(error.name) + '&payload=' + encodeURIComponent(payload) + '&type=embed&level=error';
+                                req.open('POST', 'https://api.orderonline.id/log', true);
+                                req.setRequestHeader('Content-type', 'application/x-www-form-urlencoded');
+                                req.send(params);
+                            };
+                        }
+                        
+                        try {
+                            if (typeof xEmbedScript != 'function') {
+                                var xEmbedScript = function () {
+                                    !function(w, d, e, v, id, t, s) {
+                                        if (d.getElementById(id)) return;
+                                        t = d.createElement(e);t.async = !0;t.src = v;t.id = id;
+                                        s = d.getElementsByTagName(e)[0];
+                                        s.parentNode.insertBefore(t, s);
+                                    }(window, document, 'script', 'https://cdn.orderonline.id/js/embed-v2-slim.min.js?v=8.0.4', 'oo-embed-js');
+                                };
+                            }
+                            
+                            if (typeof xEmbedInit != 'function') {
+                                var xEmbedInit = function (w, n) {
+                                    if (w.ooe) return;
+                                    n = w.ooe = function() {
+                                        n.callMethod ? n.callMethod.apply(n, arguments) : n.queue.push(arguments)
+                                    };
+                                    if (!w._ooe) w._ooe = n;
+                                    n.push = n;n.loaded = !0;n.version = '8.0.4';n.queue = [];
+                                };
+                            }
+                            
+                            xEmbedInit(window);
+                            ooe('setup', 'redirect', 'https://nava.orderonline.id');
+                            ooe('init', '5f119cd08dcbdb2737678706', '691241947a908bdb630f1266', '691241947a908bdb630f1267', 'oo-embed-form-clothing-thin-casual-pants-7575', {
+                                "mode":"page",
+                                "action":"Klik untuk pemesanan",
+                                "title":"Form Pemesanan",
+                                "triggerPixel":true,
+                                "triggerGtm":true
+                            });
+                            
+                            if (!window.jQuery) {
+                                !function(w, d, e, v, id, t, s) {
+                                    if (d.getElementById(id)) return;
+                                    t = d.createElement(e);t.async = !0;t.src = v;t.id = id;
+                                    t.addEventListener('load', xEmbedScript);
+                                    s = d.getElementsByTagName(e)[0];
+                                    s.parentNode.insertBefore(t, s);
+                                }(window, document, 'script', 'https://cdn.orderonline.id/js/vendor/jquery.min.js', 'oo-embed-jquery');
+                            } else {
+                                xEmbedScript();
+                            }
+                        } catch (e) {
+                            xLogError(e);
+                            throw e;
+                        }
+                    </script>
+                    <!-- End OrderOnline Embed Code -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <custom-footer></custom-footer>
+
+    <!-- Social Proof Popup Container -->
+    <div id="socialProofContainer"></div>
+
+    <!-- Sticky CTA -->
+    <div class="fixed bottom-0 left-0 right-0 bg-white shadow-2xl z-50 transform translate-y-full transition-transform duration-300" id="stickyCTA">
+        <div class="container mx-auto px-4 py-4">
+            <div class="flex flex-col sm:flex-row items-center justify-between gap-4">
+                <div>
+                    <span class="text-sm line-through opacity-70">Rp 350.956</span>
+                    <span class="text-xl font-bold text-accent ml-2">Rp 175.478</span>
+                </div>
+                <a href="#order" class="bg-accent text-white px-6 py-3 rounded-full font-semibold hover:bg-highlight transition-colors duration-300 flex items-center gap-2">
+                    <i data-feather="shopping-bag" class="w-4 h-4"></i>
+                    Pesan Sekarang - Diskon 50%
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Component Scripts -->
+    <script src="components/navbar.js"></script>
+    <script src="components/footer.js"></script>
+    
+    <!-- Main Script -->
+    <script src="script.js"></script>
+    
+    <!-- Feather Icons -->
+    <script>feather.replace();</script>
+<script src="https://huggingface.co/deepsite/deepsite-badge.js"></script>
+</body>
+</html>
